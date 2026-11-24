@@ -1,1 +1,1 @@
-# RAG_API
+# AI - powered medical RAG system 
